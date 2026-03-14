@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playa Nueva Romana — Paraíso Caribeño, República Dominicana</title>
+    <meta name="description"
+        content="Descubre Playa Nueva Romana, un paraíso de aguas turquesas, arena blanca y naturaleza exuberante en la República Dominicana. Tu escapada de lujo te espera." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-script">Playa</span>
+                <span class="logo-sans">Nueva Romana</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#actividades" class="nav-link">Qué hacer</a></li>
+                <li><a href="#como-llegar" class="nav-link">Cómo llegar</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                <li><a href="#descubrir" class="nav-link">Descubrir</a></li>
+                <li><a href="#gastronomia" class="nav-link">Gastronomía</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="search-btn" id="searchBtn" aria-label="Buscar">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-mosaic">
+            <div class="mosaic-item mosaic-tall" data-parallax="0.04">
+                <img src="https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?w=800&q=85&auto=format&fit=crop"
+                    alt="Aerial beach view" loading="eager" />
+            </div>
+            <div class="mosaic-col-right">
+                <div class="mosaic-item" data-parallax="0.06">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=85&auto=format&fit=crop"
+                        alt="White sand beach" loading="eager" />
+                </div>
+                <div class="mosaic-row-bottom">
+                    <div class="mosaic-item" data-parallax="0.05">
+                        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=500&q=85&auto=format&fit=crop"
+                            alt="Palm trees" loading="eager" />
+                    </div>
+                    <div class="mosaic-item" data-parallax="0.07">
+                        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=500&q=85&auto=format&fit=crop"
+                            alt="Ocean waves" loading="eager" />
+                    </div>
+                </div>
+            </div>
+            <div class="mosaic-col-far">
+                <div class="mosaic-item" data-parallax="0.05">
+                    <img src="https://images.unsplash.com/photo-1473177104440-ffee2f376098?w=500&q=85&auto=format&fit=crop"
+                        alt="Wooden pier" loading="eager" />
+                </div>
+                <div class="mosaic-item" data-parallax="0.04">
+                    <img src="https://images.unsplash.com/photo-1559827291-72ee739d0d9a?w=500&q=85&auto=format&fit=crop"
+                        alt="Hammock over water" loading="eager" />
+                </div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow reveal-fade">República Dominicana</p>
+            <h1 class="hero-title reveal-fade delay-1">¿Qué hacer?</h1>
+            <p class="hero-subtitle reveal-fade delay-2">en Playa Nueva Romana</p>
+            <div class="hero-divider reveal-fade delay-3"></div>
+            <p class="hero-desc reveal-fade delay-3">Aguas turquesas · Arena blanca · Naturaleza exuberante</p>
+            <a href="#actividades" class="hero-cta reveal-fade delay-4">
+                <span>Explorar</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+            </a>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Desliza</span>
+        </div>
+    </section>
+
+    <!-- SECTION 1 — ACTIVITIES -->
+    <section id="actividades" class="section activities-section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">Experiencias</span>
+                <h2 class="section-title">Actividades en<br><em>Playa Nueva Romana</em></h2>
+                <p class="section-desc">Cada momento en estas aguas es una aventura que recordarás para siempre.</p>
+            </div>
+            <div class="activities-grid">
+                <div class="activity-card reveal-up delay-1">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=700&q=80&auto=format&fit=crop"
+                            alt="Snorkeling" loading="lazy" />
+                        <div class="card-img-overlay"></div>
+                        <span class="card-tag">Aventura</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-icon">🤿</div>
+                        <h3>Snorkeling</h3>
+                        <p>Sumérgete en aguas cristalinas y descubre un mundo submarino lleno de color y vida.</p>
+                        <a href="#" class="card-link">Más info <span>→</span></a>
+                    </div>
+                </div>
+                <div class="activity-card reveal-up delay-2">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1472745433479-4556f22e32c2?w=700&q=80&auto=format&fit=crop"
+                            alt="Kayaking" loading="lazy" />
+                        <div class="card-img-overlay"></div>
+                        <span class="card-tag">Deportes</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-icon">🛶</div>
+                        <h3>Kayaking</h3>
+                        <p>Explora la costa caribeña a tu ritmo desde la tranquilidad de un kayak.</p>
+                        <a href="#" class="card-link">Más info <span>→</span></a>
+                    </div>
+                </div>
+                <div class="activity-card reveal-up delay-3">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1500673922987-e212871fec22?w=700&q=80&auto=format&fit=crop"
+                            alt="Boat tours" loading="lazy" />
+                        <div class="card-img-overlay"></div>
+                        <span class="card-tag">Tours</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-icon">⛵</div>
+                        <h3>Paseos en Bote</h3>
+                        <p>Navega por aguas turquesas y descubre calas escondidas en excursiones privadas.</p>
+                        <a href="#" class="card-link">Más info <span>→</span></a>
+                    </div>
+                </div>
+                <div class="activity-card reveal-up delay-4">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80&auto=format&fit=crop"
+                            alt="Beach walking" loading="lazy" />
+                        <div class="card-img-overlay"></div>
+                        <span class="card-tag">Relax</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-icon">🏖️</div>
+                        <h3>Caminata en Playa</h3>
+                        <p>Pasea descalzo por kilómetros de arena blanca con el Caribe como horizonte.</p>
+                        <a href="#" class="card-link">Más info <span>→</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2 — DISCOVER -->
+    <section id="descubrir" class="section discover-section">
+        <div class="discover-bg-shape"></div>
+        <div class="container">
+            <div class="discover-grid">
+                <div class="discover-img-col reveal-left">
+                    <div class="discover-img-main">
+                        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=900&q=85&auto=format&fit=crop"
+                            alt="Caribbean nature" loading="lazy" />
+                    </div>
+                    <div class="discover-img-accent">
+                        <img src="https://images.unsplash.com/photo-1559827291-72ee739d0d9a?w=500&q=85&auto=format&fit=crop"
+                            alt="Relaxation" loading="lazy" />
+                    </div>
+                    <div class="discover-badge">
+                        <span class="badge-number">365</span>
+                        <span class="badge-text">días de<br>paraíso</span>
+                    </div>
+                </div>
+                <div class="discover-text-col reveal-right">
+                    <span class="section-label">Descubrir</span>
+                    <h2 class="section-title">Un paraíso<br><em>que te espera</em></h2>
+                    <p class="discover-intro">Playa Nueva Romana reúne todo lo que hace del Caribe el destino más
+                        codiciado del mundo.</p>
+                    <div class="discover-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🌿</div>
+                            <div class="feature-text">
+                                <h4>Naturaleza Caribeña</h4>
+                                <p>Ecosistemas únicos, fauna marina y flora tropical que te dejarán sin aliento.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🌊</div>
+                            <div class="feature-text">
+                                <h4>Relajación Total</h4>
+                                <p>El sonido del mar, la brisa cálida y horizontes infinitos que renuevan el alma.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✨</div>
+                            <div class="feature-text">
+                                <h4>Ambiente de Lujo</h4>
+                                <p>Una atmósfera exclusiva donde la elegancia se funde con la autenticidad caribeña.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#actividades" class="btn-primary">Descubrir más</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3 — GASTRONOMY -->
+    <section id="gastronomia" class="section gastronomy-section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">Sabores del Caribe</span>
+                <h2 class="section-title">Gastronomía<br><em>de mar y tierra</em></h2>
+                <p class="section-desc">Mariscos frescos, sabores tropicales y restaurantes frente al mar para una
+                    experiencia gastronómica única.</p>
+            </div>
+            <div class="gastro-grid">
+                <div class="gastro-item gastro-large reveal-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=900&q=80&auto=format&fit=crop"
+                        alt="Seafood platter" loading="lazy" />
+                    <div class="gastro-overlay">
+                        <h3>Mariscos del Caribe</h3>
+                        <p>Langosta, camarones y pescado fresco preparados con recetas dominicanas.</p>
+                    </div>
+                </div>
+                <div class="gastro-item reveal-up delay-2">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80&auto=format&fit=crop"
+                        alt="Beach restaurant" loading="lazy" />
+                    <div class="gastro-overlay">
+                        <h3>Restaurantes en la Playa</h3>
+                        <p>Mesas al borde del mar con vistas espectaculares.</p>
+                    </div>
+                </div>
+                <div class="gastro-item reveal-up delay-3">
+                    <img src="https://images.unsplash.com/photo-1551218372-a8789b81b253?w=600&q=80&auto=format&fit=crop"
+                        alt="Tropical cocktails" loading="lazy" />
+                    <div class="gastro-overlay">
+                        <h3>Cócteles Tropicales</h3>
+                        <p>Ron dominicano con frutas tropicales y colores vibrantes.</p>
+                    </div>
+                </div>
+                <div class="gastro-item reveal-up delay-4">
+                    <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=600&q=80&auto=format&fit=crop"
+                        alt="Fresh fruits" loading="lazy" />
+                    <div class="gastro-overlay">
+                        <h3>Frutas Tropicales</h3>
+                        <p>Mango, coco, piña y papaya directamente del paraíso.</p>
+                    </div>
+                </div>
+                <div class="gastro-item reveal-up delay-5">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80&auto=format&fit=crop"
+                        alt="Ceviche" loading="lazy" />
+                    <div class="gastro-overlay">
+                        <h3>Ceviche Caribeño</h3>
+                        <p>Pescado fresco marinado con limón, cilantro y ají caballero.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 — HOW TO GET THERE -->
+    <section id="como-llegar" class="section arrival-section">
+        <div class="arrival-bg">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80&auto=format&fit=crop"
+                alt="Beach background" loading="lazy" />
+            <div class="arrival-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="section-header light reveal-up">
+                <span class="section-label">Acceso</span>
+                <h2 class="section-title">¿Cómo llegar?</h2>
+                <p class="section-desc">Playa Nueva Romana está ubicada en La Romana, a un fácil trayecto desde Santo
+                    Domingo.</p>
+            </div>
+            <div class="arrival-cards">
+                <div class="arrival-card reveal-up delay-1">
+                    <div class="arrival-icon">✈️</div>
+                    <h3>Desde el Aeropuerto</h3>
+                    <p>El Aeropuerto Internacional de La Romana (LRM) queda a <strong>15 minutos</strong>. El Aeropuerto
+                        Las Américas (SDQ) en Santo Domingo a <strong>1h 30min</strong>.</p>
+                </div>
+                <div class="arrival-card reveal-up delay-2">
+                    <div class="arrival-icon">🚗</div>
+                    <h3>Desde Santo Domingo</h3>
+                    <p>Toma la <strong>Autopista del Este</strong> (A4) hacia La Romana. El trayecto es de
+                        aproximadamente <strong>120 km</strong>, unos 90 minutos en auto.</p>
+                </div>
+                <div class="arrival-card reveal-up delay-3">
+                    <div class="arrival-icon">🚌</div>
+                    <h3>Transporte Público</h3>
+                    <p>Hay servicios de <strong>autobuses express</strong> desde Santo Domingo hacia La Romana con
+                        frecuencia cada 30 minutos durante el día.</p>
+                </div>
+            </div>
+            <div class="map-section reveal-up delay-4">
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60676.78847593567!2d-68.9958899!3d18.4272!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ea8a117e10e1895%3A0x9c0a8e9f5a91f4c7!2sLa%20Romana%2C%20Dominican%20Republic!5e0!3m2!1sen!2sus!4v1"
+                        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Mapa Playa Nueva Romana">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacto" class="site-footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,40 C240,0 480,80 720,40 C960,0 1200,80 1440,40 L1440,0 L0,0 Z" fill="#f0f7f9" />
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-script">Playa</span>
+                        <span class="logo-sans">Nueva Romana</span>
+                    </div>
+                    <p>El Caribe en su estado más puro. Aguas turquesas, arena blanca y momentos que duran para siempre.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter/X">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Explorar</h4>
+                    <ul>
+                        <li><a href="#actividades">Qué hacer</a></li>
+                        <li><a href="#descubrir">Descubrir</a></li>
+                        <li><a href="#gastronomia">Gastronomía</a></li>
+                        <li><a href="#como-llegar">Cómo llegar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Información</h4>
+                    <ul>
+                        <li><a href="#">Turismo responsable</a></li>
+                        <li><a href="#">Guía de viaje</a></li>
+                        <li><a href="#">Mejor época</a></li>
+                        <li><a href="#">Alojamiento</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            La Romana, República Dominicana
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 0h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 7.56a16 16 0 0 0 6.29 6.29l1.62-1.58a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 14.5z" />
+                            </svg>
+                            +1 (809) 000-0000
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            info@playanuevromana.do
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Playa Nueva Romana · República Dominicana · Todos los derechos reservados</p>
+                <p>Diseñado con ❤️ para el paraíso caribeño</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
